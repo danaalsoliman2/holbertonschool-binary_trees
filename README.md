@@ -18,6 +18,7 @@ Project on binary trees in C (Holberton School).
 - **13.** Nodes - `13-binary_tree_nodes.c`
 - **14.** Balance factor - `14-binary_tree_balance.c`
 - **15.** Is full - `15-binary_tree_is_full.c`
+- **16.** Is perfect - `16-binary_tree_is_perfect.c`
 
 ## Authors
 - Dana Alsoliman
