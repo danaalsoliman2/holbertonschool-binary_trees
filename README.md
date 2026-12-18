@@ -3,6 +3,7 @@ Project on binary trees in C (Holberton School).
 
 ## Tasks
 - 0. New node - `0-binary_tree_node.c`
+- 1. Insert left - `1-binary_tree_insert_left.c`
 
 ## Authors
 - Dana Alsoliman
