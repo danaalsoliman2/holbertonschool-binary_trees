@@ -13,6 +13,7 @@ Project on binary trees in C (Holberton School).
 - **8.** Post-order traversal - `8-binary_tree_postorder.c`
 - **9.** Height - `9-binary_tree_height.c`
 - **10.** Depth - `10-binary_tree_depth.c`
+- **11.** Size - `11-binary_tree_size.c`
 
 ## Authors
 - Dana Alsoliman
